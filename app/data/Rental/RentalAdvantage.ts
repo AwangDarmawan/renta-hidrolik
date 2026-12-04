@@ -1,7 +1,7 @@
 export const RentalAdvantage = [
   {
     slug: "jacking-50-ton",
-    image: "/Images/Jacking50ton.webp",
+    image: "/Images/Spect50ton.webp",
     alt: "Keunggulan Jacking 50 Ton",
     items: [
       "Kapasitas pengangkatan hingga 50 ton",
@@ -11,7 +11,7 @@ export const RentalAdvantage = [
   },
   {
     slug: "jacking-100-ton",
-    image: "/Images/Jacking100ton-keunggulan.webp",
+    image: "/Images/tentang-1.webp",
     alt: "Keunggulan Jacking 100 Ton",
     items: [
       "Keunggulan Jacking 100 Ton 1",

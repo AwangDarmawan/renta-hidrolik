@@ -1,5 +1,3 @@
-
-
 export const RentalProduk = [
   {
     slug: "jacking-50-ton",
@@ -8,6 +6,7 @@ export const RentalProduk = [
     image: "/Images/Jacking50ton.webp",
     alt: "Jacking hidrolik 50 ton Indonesia Projek Logistik",
     code: "RC 506",
+    unit: "4",
     availability: "Tersedia",
     badge: "Produk Baru",
     description:
@@ -20,6 +19,7 @@ export const RentalProduk = [
     image: "/Images/Jacking100ton.webp",
     alt: "Jacking hidrolik 100 ton Indonesia Projek Logistik",
     code: "RR10013",
+     unit: "Unit",
     availability: "Tersedia",
     badge: null,
     description:
@@ -56,6 +56,7 @@ export const RentalProduk = [
     image: "/Images/EvoSeries.webp",
     alt: "Evo Series Indonesia Projek Logistik",
     code: "EVO840380",
+    unit: "Unit",
     availability: "Tersedia",
     badge: "Produk Terlaris",
     description:
@@ -68,6 +69,7 @@ export const RentalProduk = [
     image: "/Images/ZG6-Gasolin.webp",
     alt: "ZG6 Gasoline Hydraulic Pumps Indonesia Projek Logistik",
     code: "ZG6440MX-BCFH",
+    unit: "Unit",
     availability: "Tersedia",
     badge: "Produk Terlaris",
     description:

@@ -11,14 +11,13 @@ export default function RentalAdvantages({ item }: Props) {
 
   return (
     <section
-      id="rental-advantage"
+      id="rental-advantages"
       aria-labelledby="rental-advantages-heading"
       className="scroll-mt-28 sm:scroll-mt-32"
     >
-      {/* Satu Card Keunggulan */}
       <article className="overflow-hidden rounded-xl border border-neutral-200 bg-white shadow-sm transition-shadow duration-300 hover:shadow-md sm:rounded-2xl">
 
-        {/* Header Card */}
+        {/* Header Keunggulan */}
         <header className="border-b border-neutral-100 p-4 sm:p-6 lg:px-8 lg:py-6">
           <p className="mb-2 text-[11px] font-bold uppercase tracking-[0.16em] text-[#D4A017] sm:text-xs">
             Keunggulan Produk Kami
@@ -32,18 +31,18 @@ export default function RentalAdvantages({ item }: Props) {
           </h2>
         </header>
 
-        {/* Konten Card */}
+        {/* Konten Keunggulan */}
         <div className="grid grid-cols-1 items-center gap-6 p-4 sm:gap-8 sm:p-6 lg:grid-cols-2 lg:gap-10 lg:p-8">
 
           {/* Gambar Keunggulan */}
-          <figure>
+          <figure className="w-full">
             <div className="group relative aspect-4/3 w-full overflow-hidden rounded-lg border border-neutral-100 bg-neutral-50 sm:rounded-xl">
               <Image
                 src={advantage.image}
                 alt={advantage.alt}
                 fill
                 sizes="(max-width: 1023px) 100vw, 50vw"
-                className="object-contain p-4 transition-transform duration-500 ease-out motion-safe:group-hover:scale-105 sm:p-5"
+                className="object-contain transition-transform duration-500 ease-out motion-safe:group-hover:scale-105"
               />
             </div>
           </figure>

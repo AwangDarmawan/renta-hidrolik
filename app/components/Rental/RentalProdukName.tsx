@@ -42,7 +42,7 @@ export default function RentalProductName({ item }: Props) {
               aria-hidden="true"
               className="size-2 shrink-0 rounded-full bg-green-500"
             />
-            {item.availability}
+            {item.availability} {item.unit} Unit
           </p>
         </header>
 
