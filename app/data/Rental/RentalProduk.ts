@@ -6,7 +6,7 @@ export const RentalProduk = [
     image: "/Images/Jacking50ton.webp",
     alt: "Jacking hidrolik 50 ton Indonesia Projek Logistik",
     code: "RC 506",
-    unit: "4",
+    unit: "8",
     availability: "Tersedia",
     badge: "Produk Baru",
     description:
@@ -14,40 +14,42 @@ export const RentalProduk = [
   },
   {
     slug: "jacking-100-ton",
-    name: "Jacking 100 Ton",
+    name: "Hydraulic Jacking 100 Ton",
     category: "Jacking",
     image: "/Images/Jacking100ton.webp",
     alt: "Jacking hidrolik 100 ton Indonesia Projek Logistik",
     code: "RR10013",
-     unit: "Unit",
+    unit: "2",
     availability: "Tersedia",
     badge: null,
     description:
-      "Peralatan pengangkat hidrolik untuk mendukung pekerjaan jacking pada kebutuhan industri dan konstruksi.",
+      "Dukung pekerjaan pengangkatan beban berat dengan Hydraulic Jack RR10013 berkapasitas 100 ton. Dirancang untuk membantu pekerjaan lifting secara kuat, stabil, dan presisi, sehingga menjadi solusi tepat untuk kebutuhan proyek industri, konstruksi, dan infrastruktur. IPL siap mendukung kebutuhan rental peralatan hydraulic jacking untuk berbagai skala pekerjaan.",
   },
   {
     slug: "jacking-200-ton",
-    name: "Jacking 200 Ton",
+    name: "Hydraulic Jacking 200 Ton",
     category: "Jacking",
     image: "/Images/Jacking200ton.webp",
     alt: "Jacking hidrolik 200 ton Indonesia Projek Logistik",
     code: "RR2006",
+    unit: "8",
     availability: "Tersedia",
     badge: "Produk Terlaris",
     description:
-      "Peralatan pengangkat hidrolik untuk mendukung pekerjaan jacking pada kebutuhan industri dan proyek.",
+      "Hydraulic Jacking RR2006 berkapasitas 200 ton merupakan solusi andal untuk mendukung pekerjaan pengangkatan beban berat. Dirancang untuk kebutuhan proyek industri, konstruksi, dan infrastruktur yang membutuhkan dukungan sistem hydraulic jacking yang kuat, stabil, dan presisi. IPL menyediakan layanan rental hydraulic jack 200 ton untuk membantu kelancaran pekerjaan proyek Anda.",
   },
   {
     slug: "jacking-500-ton",
-    name: "Jacking 500 Ton",
+    name: "Hydraulic Jacking 500 Ton",
     category: "Jacking",
     image: "/Images/Jacking500ton.webp",
     alt: "Jacking hidrolik 500 ton Indonesia Projek Logistik",
     code: "CLRG 5006",
+    unit: "6",
     availability: "Tersedia",
     badge: "Produk Terlaris",
     description:
-      "Peralatan pengangkat hidrolik untuk mendukung pekerjaan pengangkatan beban berat pada proyek industri dan konstruksi.",
+      "Hydraulic Jacking CLRG 5006 berkapasitas 500 ton merupakan solusi profesional untuk mendukung pekerjaan pengangkatan beban ekstra berat. Dirancang untuk kebutuhan proyek industri, konstruksi, dan infrastruktur berskala besar yang membutuhkan sistem hydraulic jacking dengan kapasitas tinggi, stabil, dan presisi. IPL menyediakan layanan rental Hydraulic Jacking 500 Ton untuk membantu mendukung kelancaran pekerjaan proyek dengan peralatan yang tepat dan dukungan profesional",
   },
   {
     slug: "evo-series",
@@ -56,11 +58,11 @@ export const RentalProduk = [
     image: "/Images/EvoSeries.webp",
     alt: "Evo Series Indonesia Projek Logistik",
     code: "EVO840380",
-    unit: "Unit",
+    unit: "1",
     availability: "Tersedia",
     badge: "Produk Terlaris",
     description:
-      "Peralatan pengangkat hidrolik untuk mendukung pekerjaan pengangkatan beban berat pada proyek industri dan konstruksi.",
+      "Evo Series – Synchronous Lifting System adalah sistem pengangkatan hidrolik yang dirancang untuk mengangkat beban berat pada beberapa titik secara bersamaan dengan kontrol terpusat dan presisi tinggi. Dilengkapi teknologi PLC dan sistem pengoperasian tersinkronisasi untuk mendukung pekerjaan pengangkatan struktur besar dan proyek industri",
   },
   {
     slug: "zg6-gasoline-hydraulic-pumps",
@@ -69,11 +71,11 @@ export const RentalProduk = [
     image: "/Images/ZG6-Gasolin.webp",
     alt: "ZG6 Gasoline Hydraulic Pumps Indonesia Projek Logistik",
     code: "ZG6440MX-BCFH",
-    unit: "Unit",
+    unit: "1",
     availability: "Tersedia",
     badge: "Produk Terlaris",
     description:
-      "Peralatan pengangkat hidrolik untuk mendukung pekerjaan pengangkatan beban berat pada proyek industri dan konstruksi.",
+      "Enerpac ZG6 Gasoline Hydraulic Pump merupakan pompa hidrolik bertekanan tinggi bertenaga mesin bensin yang dirancang untuk mengoperasikan silinder hidrolik double-acting pada pekerjaan industri berat. Dengan tekanan maksimum 700 Bar dan kapasitas oli 40 liter, unit ini menawarkan performa bertenaga, aliran oli yang stabil, serta fleksibilitas penggunaan di lapangan tanpa bergantung pada sumber listrik eksternal.",
   },
 ];
 

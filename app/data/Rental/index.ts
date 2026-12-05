@@ -1,6 +1,18 @@
 import { RentalProduk } from "./RentalProduk";
 import { RentalAdvantage } from "./RentalAdvantage";
-import { RentalSize } from "./RentalSize";
+import { RentalProject } from "./RentalProject";
+
+export type RentalAdvantageImage = {
+  image: string;
+  alt: string;
+  items: string[];
+};
+
+export type RentalAdvantageData =
+  | RentalAdvantageImage
+  | {
+      images: RentalAdvantageImage[];
+    };
 
 export const Rental = RentalProduk.map((produk) => {
   const advantage = RentalAdvantage.find(
@@ -13,13 +25,14 @@ export const Rental = RentalProduk.map((produk) => {
     );
   }
 
+  const project = RentalProject.find(
+    (item) => item.slug === produk.slug
+  );
+
   return {
     ...produk,
     advantages: advantage,
-    dimensions:
-      RentalSize.find(
-        (item) => item.slug === produk.slug
-      ) ?? null,
+    projects: project?.projects ?? [],
   };
 });
 

@@ -2,8 +2,9 @@
 import type { RentalItem } from "@/app/data/Rental";
 import RentalProductName from "@/app/components/Rental/RentalProdukName";
 import RentalAdvantages from "@/app/components/Rental/RentalAdvantages";
-import RentalDimensions from "@/app/components/Rental/RentalDimensions";
+
 import RentalNavDetail from "./RentalNavDetail";
+import RentalProjects from "./RentalProjects";
 
 type Props = {
   item: RentalItem;
@@ -19,7 +20,7 @@ export default function RentalDetail({ item }: Props) {
 
         <RentalAdvantages item={item} />
 
-        <RentalDimensions item={item} />
+        <RentalProjects item={item} />
       </article>
     </main>
   );
