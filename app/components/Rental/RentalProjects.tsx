@@ -22,14 +22,14 @@ export default function RentalProjects({ item }: Props) {
       {/* HEADER */}
       <header className="mb-6 sm:mb-8">
         <p className="mb-2 text-[11px] font-bold uppercase tracking-[0.16em] text-[#D4A017] sm:text-xs">
-          Dokumentasi Proyek Rental
+          Dokumentasi Projek Rental
         </p>
 
         <h2
           id="rental-projects-heading"
           className="text-xl font-bold tracking-tight text-neutral-900 sm:text-2xl lg:text-3xl"
         >
-          Proyek Kami
+          Projek Kami
         </h2>
 
         <p className="mt-2 max-w-3xl text-sm leading-relaxed text-neutral-600 sm:text-base">

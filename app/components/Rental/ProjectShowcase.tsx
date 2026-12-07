@@ -48,7 +48,7 @@ export default function ProjectShowcase() {
             />
 
             <figcaption className="sr-only">
-              Jangkauan pelanggan dan proyek Indonesia Projek Logistik
+              Jangkauan pelanggan dan projek Indonesia Projek Logistik
               di berbagai wilayah Indonesia.
             </figcaption>
           </figure>
@@ -67,18 +67,18 @@ export default function ProjectShowcase() {
 
             {/* Title */}
             <p className="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-[#B8860B] sm:text-sm">
-              Proyek Kami
+              Projek Kami
             </p>
 
             <h2
               id="projects-heading"
               className="text-2xl font-bold leading-tight text-neutral-950 sm:text-3xl lg:text-4xl"
             >
-              Proyek yang Telah Kami Kerjakan
+              Projek yang Telah Kami Kerjakan
             </h2>
 
             <p className="mx-auto mt-3 max-w-2xl text-sm leading-7 text-neutral-600 sm:text-base">
-              Dokumentasi berbagai proyek pengangkatan, penimbangan,
+              Dokumentasi berbagai projek pengangkatan, penimbangan,
               dan penanganan beban berat yang didukung oleh
               peralatan hidrolik profesional Indonesia Projek Logistik.
             </p>
