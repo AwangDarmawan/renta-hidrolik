@@ -2,7 +2,7 @@
 import Link from "next/link";
 import Image from "next/image";
 
-import PhoneIcon from "../../Icons/PhoneIcon";
+import WhatsAppIcon from "../../Icons/WhatsAppIcon";
 import UserIcon from "../../Icons/UserIcon";
 
 
@@ -62,7 +62,7 @@ export default function Navbar() {
                     aria-label="Pilih WhatsApp untuk menghubungi kami"
                     className={`${focusStyle} flex cursor-pointer list-none items-center gap-2 text-neutral-950 hover:text-white [&::-webkit-details-marker]:hidden`}
                   >
-                    <PhoneIcon />
+                    <WhatsAppIcon />
                     <span>Hubungi Kami</span>
                   </summary>
 
@@ -126,7 +126,7 @@ export default function Navbar() {
                     aria-label="Pilih WhatsApp untuk menghubungi kami"
                     className={`${focusStyle} flex cursor-pointer list-none items-center p-1 text-neutral-950 hover:text-white [&::-webkit-details-marker]:hidden`}
                   >
-                    <PhoneIcon mobile />
+                    <WhatsAppIcon mobile />
                   </summary>
 
                   <div className={dropdownStyle}>
@@ -200,7 +200,7 @@ export default function Navbar() {
                 href="/#rental-showcase"
                 className={`${focusStyle} font-medium text-gray-800 hover:text-black`}
               >
-                Alat dan Bahan
+                 Jacking & power pack
               </Link>
             </li>
             <li className="shrink-0">
@@ -208,7 +208,7 @@ export default function Navbar() {
                 href="/#projek"
                 className={`${focusStyle} flex items-center gap-2 font-medium text-gray-800 hover:text-black`}
               >
-                <span>Projek Kami</span>
+                <span>Projek</span>
               </Link>
             </li>
 

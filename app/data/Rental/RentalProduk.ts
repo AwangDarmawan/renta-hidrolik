@@ -53,11 +53,11 @@ export const RentalProduk = [
   },
   {
     slug: "evo-series",
-    name: "EVO823180W",
+    name: "Synchronous Lifting and Weighing Systems",
     category: "Synchronous Lifting Systems",
     image: "/Images/EvoSeries.webp",
     alt: "Evo Series Indonesia Projek Logistik",
-    code: "EVO840380",
+    code: "EVO823180W",
     unit: "1",
     availability: "Tersedia",
     badge: "Produk Terlaris",

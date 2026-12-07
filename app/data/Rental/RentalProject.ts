@@ -24,23 +24,23 @@ export const RentalProject: RentalProjectGroup[] = [
       },
     ],
   },
-  {
-    slug: "jacking-100-ton",
-    projects: [
-      {
-        name: "Project Weighing Bekapai – Pertamina Hulu Mahakam",
-        image: "/Images/projek50.webp",
-        alt: "Project Weighing Bekapai menggunakan Hydraulic Jack 50 Ton",
-        description: "Indonesia Projek Logistik turut mendukung proyek Weighing Bekapai dengan menyediakan 4 unit Hydraulic Jack 50 Ton dan 1 unit EVO823180 W untuk menunjang pekerjaan pengangkatan dan penimbangan beban. Berlokasi di PT Meindo Elang Indah, Handil, Balikpapan, proyek ini menjadi salah satu bentuk dukungan IPL dalam menyediakan solusi peralatan hidrolik untuk kebutuhan industri minyak dan gas.",
-      },
-      {
-        name: "Project Jacking Kiln Indocement – Cibinong",
-        image: "/Images/projek500.webp",
-        alt: "Project Jacking Kiln Indocement menggunakan Hydraulic Jack 500 Ton",
-        description: "Indonesia Projek Logistik mendukung pekerjaan jacking kiln Indocement Cibinong dengan menyediakan 4 unit Hydraulic Jack kapasitas 500 Ton dan 1 unit EVO823180 W Synchronous Lifting System. Peralatan ini digunakan untuk menunjang proses pengangkatan kiln dengan beban sekitar 2.000 ton secara terkoordinasi, stabil, dan presisi",
-      },
-    ],
-  },
+  // {
+  //   slug: "jacking-100-ton",
+  //   projects: [
+  //     {
+  //       name: "Project Weighing Bekapai – Pertamina Hulu Mahakam",
+  //       image: "/Images/projek50.webp",
+  //       alt: "Project Weighing Bekapai menggunakan Hydraulic Jack 50 Ton",
+  //       description: "Indonesia Projek Logistik turut mendukung proyek Weighing Bekapai dengan menyediakan 4 unit Hydraulic Jack 50 Ton dan 1 unit EVO823180 W untuk menunjang pekerjaan pengangkatan dan penimbangan beban. Berlokasi di PT Meindo Elang Indah, Handil, Balikpapan, proyek ini menjadi salah satu bentuk dukungan IPL dalam menyediakan solusi peralatan hidrolik untuk kebutuhan industri minyak dan gas.",
+  //     },
+  //     {
+  //       name: "Project Jacking Kiln Indocement – Cibinong",
+  //       image: "/Images/projek500.webp",
+  //       alt: "Project Jacking Kiln Indocement menggunakan Hydraulic Jack 500 Ton",
+  //       description: "Indonesia Projek Logistik mendukung pekerjaan jacking kiln Indocement Cibinong dengan menyediakan 4 unit Hydraulic Jack kapasitas 500 Ton dan 1 unit EVO823180 W Synchronous Lifting System. Peralatan ini digunakan untuk menunjang proses pengangkatan kiln dengan beban sekitar 2.000 ton secara terkoordinasi, stabil, dan presisi",
+  //     },
+  //   ],
+  // },
   {
     slug: "jacking-200-ton",
     projects: [

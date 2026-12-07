@@ -15,8 +15,8 @@ const sections = [
   },
   {
     id: "rental-project",
-    label: "Project",
-    image: "/Images/Size.webp",
+    label: "Projek",
+    image: "/Images/Projek1.webp",
   },
 ];
 

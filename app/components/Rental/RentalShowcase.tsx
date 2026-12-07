@@ -40,7 +40,7 @@ export default function RentalShowcase() {
 
           <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-neutral-600 sm:text-base">
             Temukan peralatan rental hidrolik untuk mendukung
-            kebutuhan industri dan proyek Anda.
+            kebutuhan industri dan projek Anda.
           </p>
 
           <div

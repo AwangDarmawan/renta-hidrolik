@@ -4,7 +4,7 @@ import Link from "next/link";
 
 const navigationLinks = [
   { href: "#tentang", label: "Tentang" },
-  { href: "#rental-showcase", label: "Alat dan Bahan" },
+  { href: "#rental-showcase", label: " Jacking & power pack" },
   { href: "#projek", label: "Projek" },
   { href: "#media-sosial", label: "Media Sosial" },
 ];
