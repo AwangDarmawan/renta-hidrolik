@@ -4,6 +4,10 @@
    PRODUK CAROUSEL ANIMATION
 ========================================= */
 
+body {
+  font-family: var(--font-poppins), sans-serif;
+}
+
 @keyframes produk-carousel-animation {
   0% {
     visibility: visible;

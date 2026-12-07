@@ -3,6 +3,7 @@ import { RentalAdvantage } from "./RentalAdvantage";
 import { RentalProject } from "./RentalProject";
 
 export type RentalAdvantageImage = {
+  title: string;
   image: string;
   alt: string;
   items: string[];

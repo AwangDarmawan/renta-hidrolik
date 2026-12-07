@@ -53,7 +53,7 @@ export const RentalProduk = [
   },
   {
     slug: "evo-series",
-    name: "Evo Series",
+    name: "EVO823180W",
     category: "Synchronous Lifting Systems",
     image: "/Images/EvoSeries.webp",
     alt: "Evo Series Indonesia Projek Logistik",
@@ -65,8 +65,8 @@ export const RentalProduk = [
       "Evo Series – Synchronous Lifting System adalah sistem pengangkatan hidrolik yang dirancang untuk mengangkat beban berat pada beberapa titik secara bersamaan dengan kontrol terpusat dan presisi tinggi. Dilengkapi teknologi PLC dan sistem pengoperasian tersinkronisasi untuk mendukung pekerjaan pengangkatan struktur besar dan proyek industri",
   },
   {
-    slug: "zg6-gasoline-hydraulic-pumps",
-    name: "ZG6 Gasoline Hydraulic Pumps",
+    slug: "ZG6-elektrical-power-pack",
+    name: "ZG6 elektrical power pack",
     category: "Gasoline Hydraulic Pumps",
     image: "/Images/ZG6-Gasolin.webp",
     alt: "ZG6 Gasoline Hydraulic Pumps Indonesia Projek Logistik",

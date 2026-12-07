@@ -10,9 +10,9 @@ export default function RentalFilter() {
       <div className="w-full max-w-34 sm:max-w-45 lg:max-w-50 xl:max-w-55">
         <label
           htmlFor="rental-category"
-          className="mb-2 block text-xs font-bold italic text-neutral-800 sm:text-sm"
+          className="mb-2 block text-xs font-bold  text-neutral-800 sm:text-sm"
         >
-         Cari Kategori Peralatan
+         Cari Kategori Alat
         </label>
 
         <div className="relative">

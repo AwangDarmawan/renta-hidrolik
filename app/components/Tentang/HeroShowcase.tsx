@@ -90,13 +90,13 @@ export default function HeroShowcase() {
           {/* MAIN HEADING */}
           <h1
             id="hero-title"
-            className="max-w-xl text-3xl font-extrabold uppercase leading-tight tracking-tight sm:text-4xl lg:text-5xl"
+            className="max-w-xl text-3xl font-extrabold uppercase leading-tight tracking-tight sm:text-4xl lg:text-5xl "
           >
             Rental Alat Jacking &amp; Hydraulic Jack
           </h1>
 
           {/* DESCRIPTION */}
-          <p className="mt-5 text-base font-medium italic leading-relaxed text-white sm:text-lg">
+          <p className="mt-5 text-base font-medium  leading-relaxed text-white sm:text-lg">
             Wujudkan pekerjaan pengangkatan beban berat dengan dukungan peralatan hidrolik yang tepat bersama PT Indonesia Projek Logistik. Kami menyediakan layanan rental berbagai peralatan hydraulic jacking, mulai dari Hydraulic Jack kapasitas 50 hingga 500 ton, Evo Series Synchronous Lifting System untuk pengangkatan serentak dengan kontrol presisi, hingga Gasoline Hydraulic Pump untuk kebutuhan operasional hidrolik bertekanan tinggi. Dengan pilihan peralatan yang mendukung berbagai skala pekerjaan industri, konstruksi, dan infrastruktur, IPL siap menjadi partner profesional dalam menunjang kelancaran proyek lifting dan jacking Anda.
           </p>
 

@@ -32,7 +32,7 @@ export default function RentalNavDetail() {
         <header className="border-b border-neutral-100 pb-3 sm:pb-4">
         <Link
           href="/#rental-showcase"
-          className="group inline-flex min-h-11 items-center gap-2.5 rounded-lg bg-neutral-100 px-4 py-2.5 text-sm font-bold text-neutral-800 shadow-sm transition-all duration-200 hover:bg-amber-100 hover:text-[#D4A017]  hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:text-[#D4A017] focus-visible:ring-offset-2 active:scale-[0.98] sm:min-h-12 sm:gap-3 sm:px-5 sm:text-base lg:text-lg"
+          className="group inline-flex min-h-11 items-center gap-2.5 rounded-lg bg-neutral-100 px-4 py-2.5 text-sm font-bold text-neutral-800 shadow-sm transition-all duration-200  hover:text-[#D4A017]  hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:text-[#D4A017] focus-visible:ring-offset-2 active:scale-[0.98] sm:min-h-12 sm:gap-3 sm:px-5 sm:text-base lg:text-lg"
         >
           <svg
             aria-hidden="true"
@@ -60,7 +60,7 @@ export default function RentalNavDetail() {
             <li key={section.id} className="min-w-0">
               <a
                 href={`#${section.id}`}
-                className="group flex min-h-14 flex-col items-center justify-center gap-1.5 py-1 text-center text-neutral-600 transition-colors duration-200 hover:text-amber-700 focus-visible:rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:ring-offset-2 sm:min-h-16 sm:gap-2"
+                className="group flex min-h-14 flex-col items-center justify-center gap-1.5 py-1 text-center text-neutral-600 transition-colors duration-200 hover:hover:text-[#D4A017] focus-visible:rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:ring-offset-2 sm:min-h-16 sm:gap-2"
               >
                 <Image
                   src={section.image}

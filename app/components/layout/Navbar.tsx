@@ -4,7 +4,7 @@ import Image from "next/image";
 
 import PhoneIcon from "../../Icons/PhoneIcon";
 import UserIcon from "../../Icons/UserIcon";
-import HomeIcon from "../../Icons/HomeIcon";
+
 
 import MemberLoginForm from "../Member/MemberLoginForm";
 
@@ -187,10 +187,10 @@ export default function Navbar() {
 
             <li className="shrink-0">
               <Link
-                href="/"
+                href="/#tentang"
                 className={`${focusStyle} flex items-center gap-2 font-medium text-gray-800 hover:text-black`}
               >
-                <HomeIcon />
+             
                 <span>Tentang</span>
               </Link>
             </li>
@@ -201,6 +201,14 @@ export default function Navbar() {
                 className={`${focusStyle} font-medium text-gray-800 hover:text-black`}
               >
                 Alat dan Bahan
+              </Link>
+            </li>
+            <li className="shrink-0">
+              <Link
+                href="/#projek"
+                className={`${focusStyle} flex items-center gap-2 font-medium text-gray-800 hover:text-black`}
+              >
+                <span>Projek Kami</span>
               </Link>
             </li>
 
