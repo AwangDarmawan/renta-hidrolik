@@ -35,6 +35,16 @@ export const RentalAdvantage = [
     ],
   },
   {
+    slug: "barton-200-ton",
+    image: "/Images/barton200.webp",
+    alt: "Keunggulan Jacking 200 Ton",
+    items: [
+      "Dilengkapi tilt saddle untuk membantu mencegah selip dan mengurangi beban tidak merata saat pengoperasian.",
+      "Dilengkapi dust seal untuk meningkatkan ketahanan terhadap goresan serta menjaga kebersihan area kerja silinder.",
+      "Fleksibel digunakan pada berbagai posisi pemasangan, baik vertikal, horizontal, maupun terbalik (upside down).",
+    ],
+  },
+  {
     slug: "jacking-500-ton",
     image: "/Images/Spect500ton.webp",
     alt: "Keunggulan Jacking 500 Ton",

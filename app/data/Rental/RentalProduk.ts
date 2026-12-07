@@ -39,6 +39,19 @@ export const RentalProduk = [
       "Hydraulic Jacking RR2006 berkapasitas 200 ton merupakan solusi andal untuk mendukung pekerjaan pengangkatan beban berat. Dirancang untuk kebutuhan proyek industri, konstruksi, dan infrastruktur yang membutuhkan dukungan sistem hydraulic jacking yang kuat, stabil, dan presisi. IPL menyediakan layanan rental hydraulic jack 200 ton untuk membantu kelancaran pekerjaan proyek Anda.",
   },
   {
+    slug: "barton-200-ton",
+    name: "Hydraulic Jacking 200 Ton",
+    category: "Jacking",
+    image: "/Images/barton200ton.webp",
+    alt: "Single Acting Medium Height Hydraulic Cylinder 200 Ton",
+    code: "RSC-200150",
+    unit: "5",
+    availability: "Tersedia",
+    badge: "Produk Terlaris",
+    description:
+      "Single Acting Medium Height Hydraulic Cylinder 200 Ton 150mm Stroke with Tilt Saddle (RSC-200150) — Barton Tools merupakan silinder hidrolik kerja tunggal (single acting) berkapasitas tinggi yang dirancang untuk pekerjaan pengangkatan, penekanan, maupun penopangan beban berat hingga 200 ton pada tekanan kerja maksimum 700 Bar (10.000 psi) dengan panjang langkah (stroke) 150 mm.",
+  },
+  {
     slug: "jacking-500-ton",
     name: "Hydraulic Jacking 500 Ton",
     category: "Jacking",
