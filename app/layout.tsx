@@ -13,6 +13,9 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   title: "Indonesia Projek Logistik",
   description: "Rental Jacking & Hydraulic Jack",
+  icons: {
+    icon: "/Images/ipl.webp",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

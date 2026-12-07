@@ -10,7 +10,7 @@ export default function RentalAdvantages({ item }: Props) {
 
   if (!advantage) return null;
 
-  // Mendukung satu gambar maupun banyak gambar
+
   const advantageGroups =
     "images" in advantage
       ? advantage.images ?? []
