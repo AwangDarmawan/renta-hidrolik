@@ -89,7 +89,7 @@ export default function ProjectShowcase() {
             {Project.map((item) => (
               <article
                 key={item.slug}
-                className="group relative flex h-full min-w-0 flex-col overflow-hidden border border-neutral-200 bg-white shadow-sm transition-shadow duration-300 hover:shadow-lg"
+                className="group relative flex h-full min-w-0 flex-col overflow-hidden rounded-xl border border-neutral-200 bg-white shadow-sm transition-shadow duration-300 hover:shadow-lg"
               >
                 {/* Gambar Proyek */}
                 <figure className="relative aspect-4/3 w-full overflow-hidden bg-neutral-100">
@@ -102,24 +102,37 @@ export default function ProjectShowcase() {
                     className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                 </figure>
-
-                {/* Informasi Proyek */}
-                <div className="relative flex flex-1 flex-col p-4 sm:p-5 lg:p-6">
-
-                  <h3 className="text-base font-bold leading-snug text-neutral-900 sm:text-lg">
+                
+                {/* INFORMASI PROYEK */}
+                <div className="flex flex-1 flex-col p-4 sm:p-5 lg:p-6">
+                <h3 className="text-base font-bold leading-snug text-neutral-900 sm:text-lg">
                     {item.name}
-                  </h3>
+                </h3>
 
-                  <p className="mt-3 text-sm leading-7 text-neutral-600 sm:text-base">
+                <details className="group/details mt-4 border-t border-neutral-200 pt-3">
+                    <summary className="flex cursor-pointer list-none items-center justify-between gap-3 text-sm font-semibold text-[#B8860B] transition-colors hover:text-[#78350F] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B8860B] focus-visible:ring-offset-4">
+                    <span className="group-open/details:hidden">
+                        Lihat deskripsi
+                    </span>
+
+                    <span className="hidden group-open/details:inline">
+                        Tutup deskripsi
+                    </span>
+
+                    <span
+                        aria-hidden="true"
+                        className="transition-transform duration-300 group-open/details:rotate-180"
+                    >
+                        ▼
+                    </span>
+                    </summary>
+
+                    <p className="mt-3 text-sm leading-7 text-neutral-600 sm:text-base">
                     {item.description}
-                  </p>
-
-                  {/* Sudut Dekoratif */}
-                  <span
-                    aria-hidden="true"
-                    className="absolute bottom-0 right-0 h-0 w-0 border-b-22px border-l-22px border-b-orange-500 border-l-transparent"
-                  />
+                    </p>
+                </details>
                 </div>
+
               </article>
             ))}
           </div>

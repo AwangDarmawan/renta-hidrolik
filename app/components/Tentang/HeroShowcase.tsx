@@ -60,6 +60,7 @@ export default function HeroShowcase() {
   return (
     <section
       aria-labelledby="hero-title"
+      id="tentang"
       className="relative isolate flex min-h-120 items-center overflow-hidden bg-neutral-950 sm:min-h-136.25 lg:min-h-160"
     >
       {/* BACKGROUND IMAGE */}
